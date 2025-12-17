@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dora | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- NAVBAR -->
+    <header>
+        <div class="container header-inner">
+            <div class="logo">Dora <span class="logo-slab">Portfolio</span></div>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="hamburger"></span>
+            </button>
+            <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <!-- HOME -->
+    <main id="main">
+    <section id="home" class="home">
+        <div class="container home-inner">
+            <div class="home-text">
+                <h1>Hi, I’m Dora<span class="accent"></span></h1>
+                <p class="lead">I build clean, accessible web experiences — focusing on front-end development, UI design, and brand presence.</p>
+                <p class="hero-meta">Available for freelance work · Open to internships</p>
+                <div class="home-cta">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#contact" class="btn outline">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <img src="./image/IMG_1038.JPG" alt="Portrait of Dora">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="hero-container" style="background-color: white;">
+        <div class="content-side">
+            <h1>About me</h1>
+            <h1 class="main-title">Developing With a Passion<br>While Exploring The World.</h1>
+            <div class="underline"></div>
+            
+            <div class="text-grid">
+                <div class="text-column">
+                      <article class="project-card">
+                    <p>I'm Dora, a growing web developer with a passion for creating clean,responsive and user-friendly websites.I work with HTML,CSS, and javascript, and i'm improving everyday by practising and building projects. </p>
+                </div>
+                <div class="text-column">
+                </div>
+            </div>
+
+            <button class="contact-btn">Contact Me</button>
+        </div>
+
+        <div class="image-side">
+            <div class="red-accent-box"></div>
+            <div class="image-wrapper">
+                <img src="./image/IMG_1038.JPG" alt="Workspace">
+            </div>
+        </div>
+    </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Selected Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image" style="background-image:url('./image/IMG_1038.JPG')"></div>
+                    <h3>Personal Portfolio</h3>
+                    <p>Modern, responsive portfolio showcasing projects and skills.</p>
+                    <a href="#" class="btn small">View Case</a>
+                </article>
+
+               
+
+                <article class="project-card">
+                    <div class="project-image"
+                     class="project-image"
+                    style="background-image:url('./download.jpg')"></div>
+                
+                    <h3> Django</h3>
+                    <p>A Django project that lets users create, edit, and delete tasks through a clean web interface.</p>
+                    <a href="#" class="btn small"> View Case</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    </section>
+    <!-- Contact -->
+     <section id="contact" class="section gray">
+        <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+            <form id="contact-form" class="contact-form">
+                <label for="name">Name</label>
+                <input id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Get in touch</h3>
+                <p>Phone: <a href="tel:+2347075429682">+234 707 542 9682</a></p>
+                <p>Email: <a href="akindienidoragold@gmail.com">akindilenidoragold@gmail.com</a></p>
+                <p>Location: Lagos, Nigeria</p>
+            </div>
+        </div>
+        </div>
+     </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Dora. All Rights Reserved.</p>
+    </footer>
+
+    </footer>
+    <script src="script.js" defer></script>
+    </body>
+</html>
